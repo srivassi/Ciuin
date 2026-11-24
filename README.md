@@ -1,6 +1,6 @@
-# Ciúnas
+# Ciúnas/Ciúin
 
-**Ciúnas** (Irish for *quiet*) is a calm sensory map for people who are easily overwhelmed by noise, light and crowds. It shows how loud, bright and busy places are, learns what bothers *you*, and helps you find somewhere calm nearby.
+**Ciúin** (Irish for *quiet*) is a calm sensory map for people who are easily overwhelmed by noise, light and crowds. It shows how loud, bright and busy places are, learns what bothers *you*, and helps you find somewhere calm nearby.
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="23%" alt="Home: a dotted globe with sheep walking paths across Europe" />
